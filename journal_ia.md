@@ -26,6 +26,16 @@ Outil : Claude (Anthropic), modèle Claude Opus 5.5, le 20 décembre 2026 : une 
 
 **Ce qui a été corrigé (par l'IA).** Les passages des documents qui présentaient la publication comme non faite et la première consigne comme le seul échange avec l'IA. Aucune correction faite par l'étudiant lui-même n'est consignée pour cet usage.
 
+## Usage 3 · Préparation du zip final
+
+**La demande de l'étudiant.** Préparer `tp6-KHALED.zip`.
+
+**Ce que l'IA a produit.** L'archive, et un essai de la mise à jour sous Windows sur une copie du projet.
+
+**Ce qui a été gardé.** L'ensemble.
+
+**Ce qui a été corrigé (par l'IA).** `mettre_a_jour.py` échouait sous Windows à cause de l'encodage de la console ; l'UTF-8 est maintenant imposé. `prep.py` et `data/` n'ont pas été modifiés.
+
 ## Usages suivants (à compléter par l'étudiant)
 
 Ajouter une entrée par nouvel usage d'une IA (par exemple pour appliquer les corrections issues des tests avec de vraies personnes). Ne rien remplir à l'avance.

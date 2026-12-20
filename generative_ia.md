@@ -95,6 +95,7 @@ Les corrections ci-dessous ont été faites **par l'IA**, à la suite de ses pro
 | Étiquette « 100 كتاب » sur celle d'une catégorie (matrice) ; étiquette de la moyenne sur l'axe | examen des captures | étiquettes déplacées |
 | « 2 أقسام » (accord incorrect) | relecture du titre de la matrice | forme du duel « قسمان » |
 | Moyenne mobile de septembre–octobre 2026 tirée vers le bas par le mois incomplet | analyse de `prep.py` (moyenne centrée) | portion tracée en pointillé, avec une note |
+| `python mettre_a_jour.py` échouait sous Windows (`UnicodeEncodeError`) | essai sur l'ordinateur de l'étudiant pendant la préparation du zip | encodage UTF-8 imposé dans `mettre_a_jour.py` ; `prep.py` non modifié |
 
 Un point a été vérifié sans correction nécessaire : la position du signe `%` et du signe `+` dans les phrases arabes (mesurée dans le navigateur : `+23 %` et `25,4 %` sont dans le bon ordre).
 

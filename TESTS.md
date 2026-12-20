@@ -12,6 +12,7 @@ Tous les tests ci-dessous se relancent avec les commandes indiquées. Navigateur
 | `normaliser()` JS = `normaliser()` de `prep.py` | `python tests/generer_cas_normaliser.py && node tests/test_normaliser.mjs` | **6 279/6 279** chaînes identiques |
 | 7 pages × 2 largeurs, recherche, filtres, export | `python tests/test_dashboard.py site tests/captures` | **47/47** |
 | Mise à jour de bout en bout sur une copie de `books.csv` (−200 lignes, +1 livre de test) | `python tests/test_mise_a_jour.py` | **15/15** |
+| Mise à jour sous Windows 10 (Python 3.11), sur une copie (−200 lignes, +1 livre de test) | `python mettre_a_jour.py`, puis ouverture des 7 pages dans Chrome | **échec au premier essai** (encodage de la console Windows), **réussi après correction** de `mettre_a_jour.py` : 3 848 exemplaires affichés, 7 pages sans erreur |
 | Reproductibilité de `prep.py` | `python prep.py data /tmp/x` puis comparaison avec `dashboard_data/` | les 17 tables sont **identiques octet par octet** à celles fournies |
 | Fichiers bruts de `data/` | empreintes MD5 avant/après | **inchangés** |
 | Site publié sur GitHub Pages (https://medval21026.github.io/TP6/) | ouverture des 7 pages dans Chrome sans interface, en navigation privée ; comparaison des fichiers en ligne avec `site/` | 7 pages affichées, aucune erreur dans la console, nom de l'auteur présent ; 36 fichiers en ligne identiques à ceux de `site/` (contrôle fait à la première publication, avant l'ajout du nom) |

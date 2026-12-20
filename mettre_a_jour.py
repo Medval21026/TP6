@@ -29,6 +29,10 @@ def lire_csv(chemin):
 
 
 def main():
+    # Console Windows (cp1252) : sans cela, l'affichage de l'arabe par prep.py fait échouer la mise à jour.
+    for flux in (sys.stdout, sys.stderr):
+        if hasattr(flux, 'reconfigure'):
+            flux.reconfigure(encoding='utf-8', errors='replace')
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--data', default=os.path.join(ICI, 'data'))
     ap.add_argument('--tables', default=os.path.join(ICI, 'dashboard_data'))
@@ -40,7 +44,8 @@ def main():
         sys.exit(f"ERREUR : {a.data}/books.csv introuvable.")
 
     print('1/4  prep.py ...')
-    r = subprocess.run([sys.executable, os.path.join(ICI, 'prep.py'), a.data, a.tables], capture_output=True, text=True)
+    r = subprocess.run([sys.executable, os.path.join(ICI, 'prep.py'), a.data, a.tables], capture_output=True, text=True,
+                       encoding='utf-8', errors='replace', env={**os.environ, 'PYTHONUTF8': '1', 'PYTHONIOENCODING': 'utf-8'})
     if r.returncode != 0:
         print(r.stdout); print(r.stderr)
         sys.exit("ERREUR : prep.py a échoué (voir le message ci-dessus). Le tableau de bord n'a pas été modifié.")
