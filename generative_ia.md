@@ -13,9 +13,11 @@ Ce document décrit précisément ce que l'IA a fait dans ce projet, ce qui a é
 | Entrées fournies par l'étudiant | le pack `TP6_dashboard_bibliotheque.zip`, le guide `TP6_guide_etudiant.pdf`, et une consigne écrite en français |
 | Mode de travail | l'IA a lu les fichiers, écrit le code, l'a exécuté, a testé le résultat dans un navigateur, et a corrigé ce que ses propres tests révélaient |
 
-**Résumé de la consigne de l'étudiant (seule demande faite à l'IA).** Réaliser et finaliser entièrement le TP 6 en individuel : analyser le pack ; exécuter `prep.py` ; compléter et exécuter le notebook (dix constats, dix `OK`, explication des totaux de prêts) ; construire les sept pages en arabe, RTL, responsive, conformes à la charte d'Iqraa Ma3i ; ne jamais modifier `data/` ni inventer de données ; rédiger `LISEZMOI.md`, `generative_ia.md` et `journal_ia.md` ; tester réellement (pages, graphiques, filtres, recherche arabe, cote, téléphone, mise à jour) ; ne pas prétendre avoir fait de test avec une vraie personne ; livrer `TP6_FINAL_INDIVIDUEL.zip`. La consigne interdisait aussi tout indicateur prétendant mesurer l'activité de l'IA dans le tableau de bord.
+**Résumé de la consigne de l'étudiant (seule demande faite à l'IA pendant la production).** Réaliser et finaliser entièrement le TP 6 en individuel : analyser le pack ; exécuter `prep.py` ; compléter et exécuter le notebook (dix constats, dix `OK`, explication des totaux de prêts) ; construire les sept pages en arabe, RTL, responsive, conformes à la charte d'Iqraa Ma3i ; ne jamais modifier `data/` ni inventer de données ; rédiger `LISEZMOI.md`, `generative_ia.md` et `journal_ia.md` ; tester réellement (pages, graphiques, filtres, recherche arabe, cote, téléphone, mise à jour) ; ne pas prétendre avoir fait de test avec une vraie personne ; livrer `TP6_FINAL_INDIVIDUEL.zip`. La consigne interdisait aussi tout indicateur prétendant mesurer l'activité de l'IA dans le tableau de bord.
 
-Aucun autre échange (prompt intermédiaire, relance, correction demandée par l'étudiant) n'a eu lieu pendant la production. Il n'existe donc pas d'historique de conversation plus détaillé à joindre.
+Aucun autre échange (prompt intermédiaire, relance, correction demandée par l'étudiant) n'a eu lieu pendant la production. Il n'existe donc pas d'historique de conversation plus détaillé à joindre pour cette phase.
+
+**Demandes faites après la production (Claude Code, modèle Claude Opus 5.5, 20 décembre 2026).** L'étudiant a demandé de mettre le projet sur GitHub et de publier la page, d'ajouter son nom dans `site/config.js`, puis de mettre à jour `TESTS.md` et ce document. L'IA a exécuté ces opérations avec le compte GitHub de l'étudiant et a ajouté `README.md`, `.gitignore`, `.gitattributes` et `site/.nojekyll`.
 
 ## 2. Ce qui n'a pas été produit par l'IA
 
@@ -45,7 +47,7 @@ Aucun autre échange (prompt intermédiaire, relance, correction demandée par l
 | `site/js/commun.js` | lecture des données, état unique, formats (4 047 ; 0,69 ; 25,4 %), info-bulles, composants de barres | 180 |
 | `site/js/pages.js` | les 7 pages et leurs 17 vues, titres-phrases calculés, recherche, export CSV | 670 |
 | `site/js/normaliser.js` | réécriture JavaScript de `normaliser()` de `prep.py` | 16 |
-| `site/config.js` | réglages (nom de l'auteur à compléter, licence, source) | 10 |
+| `site/config.js` | réglages (nom de l'auteur, licence, source) | 10 |
 | `mettre_a_jour.py` | chaîne de mise à jour : `prep.py` → contrôle des 17 tables → `site/data/donnees.js` → xlsx | 90 |
 | `tests/*.py`, `tests/*.mjs` | tests automatiques (navigateur, mise à jour, équivalence de `normaliser()`) | 160 |
 | Cellules du notebook | calcul des dix constats, partie 7 (test de mise à jour) | 60 |
@@ -98,7 +100,7 @@ Un point a été vérifié sans correction nécessaire : la position du signe `%
 
 ## 6. Vérifications et validation par l'étudiant
 
-À la date de génération de ce document, **aucune vérification humaine n'est encore consignée**. Les lignes ci-dessous sont à remplir par l'étudiant, honnêtement, au fur et à mesure.
+À la date de la dernière mise à jour de ce document (20 décembre 2026), **aucune vérification humaine n'est encore consignée** : les deux lignes renseignées décrivent des opérations faites par l'IA à la demande de l'étudiant. Les autres lignes sont à remplir par l'étudiant, honnêtement, au fur et à mesure.
 
 | Vérification | Faite ? | Date | Constat / correction |
 |---|---|---|---|
@@ -111,12 +113,12 @@ Un point a été vérifié sans correction nécessaire : la position du signe `%
 | Test croisé avec un autre étudiant (`TESTS.md`, B.1) | | | |
 | Test avec une personne extérieure qui lit l'arabe (`TESTS.md`, B.2) | | | |
 | Photo de la maquette papier validée par l'enseignant | | | |
-| Nom de l'auteur ajouté dans `site/config.js` | | | |
-| Publication sur GitHub Pages, lien vérifié en fenêtre privée | | | |
+| Nom de l'auteur ajouté dans `site/config.js` | Oui, par l'IA | 20/12/2026 | Nom fourni par l'étudiant : « Medvall khaled » ; présent sur le site en ligne |
+| Publication sur GitHub Pages, lien vérifié en fenêtre privée | Publication : oui, par l'IA. Vérification par l'étudiant : à faire | 20/12/2026 | https://medval21026.github.io/TP6/ ; les 7 pages s'ouvrent sans erreur dans un Chrome automatisé en navigation privée |
 
 ## 7. Distinction des responsabilités
 
 - **Produit par l'IA :** tout le code du tableau de bord, du script de mise à jour et des tests ; les calculs du notebook ; les textes arabes et français ; les tests automatiques et les corrections qui en découlent.
 - **Fourni par l'enseignant ou la bibliothèque, non modifié :** `prep.py`, les données brutes, la structure du notebook et ses vérifications.
-- **Sous la responsabilité de l'étudiant :** la relecture, la compréhension du code rendu, les tests avec de vraies personnes, la maquette papier, la publication, et toute correction qui en découlera (à consigner dans `journal_ia.md`).
-- **Ce que le tableau de bord ne contient pas :** aucun indicateur, badge ou score lié à l'IA. Le pied de page indique seulement le nom de l'auteur (à compléter), la source, la licence et les dates.
+- **Sous la responsabilité de l'étudiant :** la relecture, la compréhension du code rendu, les tests avec de vraies personnes, la maquette papier, la vérification du site publié, et toute correction qui en découlera (à consigner dans `journal_ia.md`).
+- **Ce que le tableau de bord ne contient pas :** aucun indicateur, badge ou score lié à l'IA. Le pied de page indique seulement le nom de l'auteur, la source, la licence et les dates.

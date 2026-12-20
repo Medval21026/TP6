@@ -14,6 +14,7 @@ Tous les tests ci-dessous se relancent avec les commandes indiquées. Navigateur
 | Mise à jour de bout en bout sur une copie de `books.csv` (−200 lignes, +1 livre de test) | `python tests/test_mise_a_jour.py` | **15/15** |
 | Reproductibilité de `prep.py` | `python prep.py data /tmp/x` puis comparaison avec `dashboard_data/` | les 17 tables sont **identiques octet par octet** à celles fournies |
 | Fichiers bruts de `data/` | empreintes MD5 avant/après | **inchangés** |
+| Site publié sur GitHub Pages (https://medval21026.github.io/TP6/) | ouverture des 7 pages dans Chrome sans interface, en navigation privée ; comparaison des fichiers en ligne avec `site/` | 7 pages affichées, aucune erreur dans la console, nom de l'auteur présent ; 36 fichiers en ligne identiques à ceux de `site/` (contrôle fait à la première publication, avant l'ajout du nom) |
 | Chargement en `file://` et en `http://` | ouverture de `site/index.html` des deux façons | page chargée, police IBM Plex Sans Arabic chargée (8 fichiers), aucune erreur |
 
 ### A.1 Détail des 47 tests du navigateur (`tests/captures/resultats.json`)
@@ -109,5 +110,5 @@ Réponses attendues (pour l'observateur uniquement) : tâche 1 → الفلسف�
 ### B.3 Autres éléments à fournir par l'étudiant
 - Photo de la maquette papier validée par l'enseignant (7 pages + Synthèse et Catalogue au format téléphone) : non produite, elle ne peut pas l'être par l'IA.
 - Essai sur un vrai téléphone (les tests à 360 px sont faits dans un navigateur simulé).
-- Publication sur GitHub Pages et ouverture du lien en fenêtre privée (nécessite le compte GitHub de l'étudiant).
+- Ouverture du lien par l'étudiant lui-même en fenêtre privée. La publication est faite (20 décembre 2026) : https://medval21026.github.io/TP6/, dépôt https://github.com/Medval21026/TP6. L'IA a vérifié le lien automatiquement (section A).
 - Corrections éventuelles après les tests B.1 et B.2, à consigner dans `journal_ia.md` si l'IA est utilisée pour les faire.
