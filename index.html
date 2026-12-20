@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة متابعة مكتبة اقرأ معي</title>
+<meta name="description" content="لوحة متابعة مكتبة اقرأ معي (نواكشوط): الرصيد والإعارات والرفوف والفهرس وجودة البيانات.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="entete">
+  <div class="entete-haut">
+    <a class="logo" href="#synthese" id="logo" aria-label="مكتبة اقرأ معي — الصفحة الأولى">
+      <!-- Logo : d'abord le fichier local assets/logo.png, sinon l'adresse officielle, sinon le nom écrit -->
+      <img src="assets/logo.png" alt="شعار مكتبة اقرأ معي" id="logo-img"
+           onerror="if(!this.dataset.essai){this.dataset.essai=1;this.src='https://iqraama3i.org/logo.png';}else{this.closest('.logo').classList.add('sans-image');}">
+      <span class="logo-texte">اقرأ معي</span>
+    </a>
+    <div class="titre-site"><b>لوحة متابعة المكتبة</b><span>مكتبة اقرأ معي · نواكشوط</span></div>
+    <div class="date-donnees" id="date-donnees"></div>
+  </div>
+  <nav class="menu" id="menu" aria-label="صفحات اللوحة">
+    <a href="#synthese" data-page="synthese">الملخص</a>
+    <a href="#fonds" data-page="fonds">الرصيد</a>
+    <a href="#usage" data-page="usage">الاستخدام</a>
+    <a href="#temps" data-page="temps">الإعارات عبر الزمن</a>
+    <a href="#rayons" data-page="rayons">الرفوف</a>
+    <a href="#catalogue" data-page="catalogue">الفهرس</a>
+    <a href="#qualite" data-page="qualite">الجودة</a>
+  </nav>
+</header>
+<div class="filtres-actifs" id="filtres-actifs" aria-live="polite"></div>
+<main id="contenu"><div class="chargement">جار تحميل البيانات…</div></main>
+<footer class="pied" id="pied"></footer>
+<div class="bulle" id="bulle" role="tooltip"></div>
+
+<script src="lib/d3.min.js"></script>
+<script src="config.js"></script>
+<script src="data/donnees.js"></script>
+<script src="js/normaliser.js"></script>
+<script src="js/commun.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>
