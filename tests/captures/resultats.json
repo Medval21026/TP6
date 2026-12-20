@@ -1,0 +1,237 @@
+[
+ {
+  "test": "bureau · page synthese s'affiche",
+  "ok": true,
+  "detail": "titre=\"الإعارات ترتفع من جديد في 2026 بعد سنة 2025 أهدأ\" svg=1"
+ },
+ {
+  "test": "bureau · page synthese sans débordement horizontal",
+  "ok": true,
+  "detail": "débordement=0px"
+ },
+ {
+  "test": "bureau · page fonds s'affiche",
+  "ok": true,
+  "detail": "titre=\"الرصيد: من أي كتب تتكون المكتبة؟\" svg=0"
+ },
+ {
+  "test": "bureau · page fonds sans débordement horizontal",
+  "ok": true,
+  "detail": "débordement=0px"
+ },
+ {
+  "test": "bureau · page usage s'affiche",
+  "ok": true,
+  "detail": "titre=\"الاستخدام: أين نشتري، وأي تبرعات نطلب؟\" svg=11"
+ },
+ {
+  "test": "bureau · page usage sans débordement horizontal",
+  "ok": true,
+  "detail": "débordement=0px"
+ },
+ {
+  "test": "bureau · page temps s'affiche",
+  "ok": true,
+  "detail": "titre=\"الإعارات عبر الزمن: هل يرتفع الإقبال؟ متى نعير؟ وكم تبقى الك\" svg=5"
+ },
+ {
+  "test": "bureau · page temps sans débordement horizontal",
+  "ok": true,
+  "detail": "débordement=0px"
+ },
+ {
+  "test": "bureau · page rayons s'affiche",
+  "ok": true,
+  "detail": "titre=\"الرفوف: ماذا نسحب، وماذا نكمل؟\" svg=0"
+ },
+ {
+  "test": "bureau · page rayons sans débordement horizontal",
+  "ok": true,
+  "detail": "débordement=0px"
+ },
+ {
+  "test": "bureau · page catalogue s'affiche",
+  "ok": true,
+  "detail": "titre=\"الفهرس: أين هذا الكتاب؟\" svg=0"
+ },
+ {
+  "test": "bureau · page catalogue sans débordement horizontal",
+  "ok": true,
+  "detail": "débordement=0px"
+ },
+ {
+  "test": "bureau · page qualite s'affiche",
+  "ok": true,
+  "detail": "titre=\"الجودة: ماذا يجب أن يصحح المتطوعون؟\" svg=0"
+ },
+ {
+  "test": "bureau · page qualite sans débordement horizontal",
+  "ok": true,
+  "detail": "débordement=0px"
+ },
+ {
+  "test": "bureau · aucune erreur JavaScript",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "tel360 · page synthese s'affiche",
+  "ok": true,
+  "detail": "titre=\"الإعارات ترتفع من جديد في 2026 بعد سنة 2025 أهدأ\" svg=1"
+ },
+ {
+  "test": "tel360 · page synthese sans débordement horizontal",
+  "ok": true,
+  "detail": "débordement=0px"
+ },
+ {
+  "test": "tel360 · page fonds s'affiche",
+  "ok": true,
+  "detail": "titre=\"الرصيد: من أي كتب تتكون المكتبة؟\" svg=0"
+ },
+ {
+  "test": "tel360 · page fonds sans débordement horizontal",
+  "ok": true,
+  "detail": "débordement=0px"
+ },
+ {
+  "test": "tel360 · page usage s'affiche",
+  "ok": true,
+  "detail": "titre=\"الاستخدام: أين نشتري، وأي تبرعات نطلب؟\" svg=11"
+ },
+ {
+  "test": "tel360 · page usage sans débordement horizontal",
+  "ok": true,
+  "detail": "débordement=0px"
+ },
+ {
+  "test": "tel360 · page temps s'affiche",
+  "ok": true,
+  "detail": "titre=\"الإعارات عبر الزمن: هل يرتفع الإقبال؟ متى نعير؟ وكم تبقى الك\" svg=5"
+ },
+ {
+  "test": "tel360 · page temps sans débordement horizontal",
+  "ok": true,
+  "detail": "débordement=0px"
+ },
+ {
+  "test": "tel360 · page rayons s'affiche",
+  "ok": true,
+  "detail": "titre=\"الرفوف: ماذا نسحب، وماذا نكمل؟\" svg=0"
+ },
+ {
+  "test": "tel360 · page rayons sans débordement horizontal",
+  "ok": true,
+  "detail": "débordement=0px"
+ },
+ {
+  "test": "tel360 · page catalogue s'affiche",
+  "ok": true,
+  "detail": "titre=\"الفهرس: أين هذا الكتاب؟\" svg=0"
+ },
+ {
+  "test": "tel360 · page catalogue sans débordement horizontal",
+  "ok": true,
+  "detail": "débordement=0px"
+ },
+ {
+  "test": "tel360 · page qualite s'affiche",
+  "ok": true,
+  "detail": "titre=\"الجودة: ماذا يجب أن يصحح المتطوعون؟\" svg=0"
+ },
+ {
+  "test": "tel360 · page qualite sans débordement horizontal",
+  "ok": true,
+  "detail": "débordement=0px"
+ },
+ {
+  "test": "tel360 · aucune erreur JavaScript",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "recherche auteur « اجاثا كريستى » trouve أجاثا كريستي",
+  "ok": true,
+  "detail": "⁦37⁩ résultats"
+ },
+ {
+  "test": "recherche avec voyelles (tashkil) tolérée",
+  "ok": true,
+  "detail": "⁦37⁩ résultats"
+ },
+ {
+  "test": "tâche 2 : « الايام » + « طه حسين » (sans hamza)",
+  "ok": true,
+  "detail": "⁦4⁩ résultats : 810.269 / 810.367 / 810.975 / 810.990"
+ },
+ {
+  "test": "recherche par cote 810.367",
+  "ok": true,
+  "detail": "⁦1⁩"
+ },
+ {
+  "test": "cote 840.10 distincte de 840.1",
+  "ok": true,
+  "detail": "840.10\tالبلاغة الواضحة البيان والمعاني و"
+ },
+ {
+  "test": "ة/ه : « مكتبه » trouve « مكتبة »",
+  "ok": true,
+  "detail": "⁦6⁩"
+ },
+ {
+  "test": "filtre famille « كتب بلغات أجنبية »",
+  "ok": true,
+  "detail": "⁦356⁩"
+ },
+ {
+  "test": "filtre catégorie dans la famille",
+  "ok": true,
+  "detail": "⁦241⁩"
+ },
+ {
+  "test": "filtre langue anglaise",
+  "ok": true,
+  "detail": "⁦115⁩"
+ },
+ {
+  "test": "clic sur une catégorie (الرصيد) la sélectionne dans الفهرس",
+  "ok": true,
+  "detail": "التاريخ ⁦154⁩"
+ },
+ {
+  "test": "le même filtre s'applique à la liste qualité",
+  "ok": true,
+  "detail": "⁦31⁩"
+ },
+ {
+  "test": "export CSV des fiches (filtré)",
+  "ok": true,
+  "detail": "31 lignes"
+ },
+ {
+  "test": "retrait du filtre -> 143 fiches",
+  "ok": true,
+  "detail": "⁦143⁩"
+ },
+ {
+  "test": "clic sur un motif filtre la liste (94 décalés)",
+  "ok": true,
+  "detail": "⁦94⁩"
+ },
+ {
+  "test": "tâche 1 : encadré de recommandations (الفلسفة وعلم النفس en tête)",
+  "ok": true,
+  "detail": "ثلاثة أقسام للتعزيز (شراء أو طلب تبرعات) الفلسفة وعلم النفس: ⁦1,46⁩ إعارة لكل كت"
+ },
+ {
+  "test": "info-bulle au survol (série mensuelle)",
+  "ok": true,
+  "detail": "سبتمبر 2025 ⁦57⁩ إعارة المتوسط على 3 أشه"
+ },
+ {
+  "test": "octobre 2026 marqué incomplet",
+  "ok": true,
+  "detail": ""
+ }
+]

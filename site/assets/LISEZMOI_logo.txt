@@ -1,0 +1,3 @@
+Déposer ici le logo officiel de la bibliothèque sous le nom logo.png (https://iqraama3i.org/logo.png).
+ضع هنا شعار المكتبة الرسمي باسم logo.png.
+Sans ce fichier, la page charge le logo depuis l'adresse officielle si Internet est disponible, sinon elle affiche le nom « اقرأ معي ».
