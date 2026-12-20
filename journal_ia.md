@@ -2,7 +2,7 @@
 
 Fichier demandé par le guide : « pour chaque usage d'une IA : la demande, ce que vous avez gardé, ce que vous avez corrigé ». Le détail complet (fichiers produits, liste des corrections, répartition des responsabilités) est dans **`generative_ia.md`** ; ce journal en donne la vue par usage.
 
-Outil : Claude (Anthropic), modèle Claude Opus 5.5, une session le 20 décembre 2026, avec un environnement d'exécution (Python, Node, Chrome).
+Outil : Claude (Anthropic), modèle Claude Opus 5.5, le 20 décembre 2026 : une session de réalisation avec un environnement d'exécution (Python, Node, Chrome), puis une session dans Claude Code pour la publication.
 
 ## Usage 1 · Réalisation complète du TP
 
@@ -14,7 +14,17 @@ Outil : Claude (Anthropic), modèle Claude Opus 5.5, une session le 20 décembre
 
 **Ce qui a été corrigé (par l'IA, après ses propres tests).** Erreur de police en `file://` ; débordement de 11 px à 360 px ; nombres groupés inversés en RTL (`047 4`) ; étiquettes coupées ou superposées (série mensuelle, lignes par année, durées, matrice) ; tranches de durée inversées ; double étiquette de mois du calendrier ; affichage des volumes manquants ; accord « قسمان » ; moyenne mobile de fin 2026 tracée en pointillé. Détail et méthode de détection : `generative_ia.md`, §5.
 
-**Ce que l'IA n'a pas fait et ne pouvait pas faire.** Test croisé, test avec un ou une bénévole, essai sur un vrai téléphone, photo de la maquette papier, publication sur GitHub Pages, relecture des textes arabes par un locuteur. Ces points sont listés dans `TESTS.md` (section B) et `generative_ia.md` (§6).
+**Ce que l'IA n'a pas fait et ne pouvait pas faire.** Test croisé, test avec un ou une bénévole, essai sur un vrai téléphone, photo de la maquette papier, relecture des textes arabes par un locuteur. Ces points sont listés dans `TESTS.md` (section B) et `generative_ia.md` (§6).
+
+## Usage 2 · Publication sur GitHub et mise à jour des documents
+
+**Les demandes de l'étudiant.** Mettre le projet sur GitHub, publier la page et donner les deux liens ; ajouter le nom « Medvall khaled » dans `site/config.js` et republier ; mettre à jour `TESTS.md` et `generative_ia.md` ; corriger ce journal et lister ce qu'il faut rendre à l'enseignant.
+
+**Ce que l'IA a produit.** Le dépôt https://github.com/Medval21026/TP6 (branche `main` : tout le projet ; branche `gh-pages` : le site) et le site https://medval21026.github.io/TP6/ ; les fichiers `README.md`, `.gitignore`, `.gitattributes` et `site/.nojekyll` ; le nom dans `site/config.js` ; les modifications de `TESTS.md`, de `generative_ia.md` et de ce journal. Elle a ouvert les 7 pages en ligne dans un Chrome automatisé, en navigation privée : aucune erreur.
+
+**Ce qui a été gardé.** L'ensemble.
+
+**Ce qui a été corrigé (par l'IA).** Les passages des documents qui présentaient la publication comme non faite et la première consigne comme le seul échange avec l'IA. Aucune correction faite par l'étudiant lui-même n'est consignée pour cet usage.
 
 ## Usages suivants (à compléter par l'étudiant)
 
@@ -27,4 +37,4 @@ Ajouter une entrée par nouvel usage d'une IA (par exemple pour appliquer les co
 
 ## Vérifications faites par l'étudiant
 
-Voir le tableau à remplir dans `generative_ia.md`, §6. À la livraison par l'IA, aucune vérification humaine n'y est encore consignée.
+Voir le tableau à remplir dans `generative_ia.md`, §6. Au 20 décembre 2026, aucune vérification humaine n'y est encore consignée.
